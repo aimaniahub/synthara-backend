@@ -1,0 +1,5 @@
+{
+  "name": "Synthara",
+  "description": "An AI-powered dataset extraction agent that turns natural language queries into clean, structured CSV datasets using Gemini 2.5 Flash and Google Search.",
+  "requestFramePermissions": []
+}
